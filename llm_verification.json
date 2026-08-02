@@ -1,0 +1,3359 @@
+{
+  "GOOGLESUPER_ACL_DELETE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID can be retrieved by listing calendars."
+      },
+      {
+        "param": "rule_id",
+        "source": "user",
+        "producers": [],
+        "note": "Rule ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ACL_GET": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID can be retrieved by listing calendars."
+      },
+      {
+        "param": "rule_id",
+        "source": "user",
+        "producers": [],
+        "note": "Rule ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ACL_INSERT": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID can be retrieved by listing calendars."
+      }
+    ]
+  },
+  "GOOGLESUPER_ACL_PATCH": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID can be retrieved by listing calendars."
+      },
+      {
+        "param": "rule_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_ACL_GET",
+            "field": "rule_id"
+          }
+        ],
+        "note": "Rule ID must be retrieved from an existing ACL rule."
+      }
+    ]
+  },
+  "GOOGLESUPER_ACL_UPDATE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID can be retrieved by listing calendars."
+      },
+      {
+        "param": "rule_id",
+        "source": "user",
+        "producers": [],
+        "note": "Rule ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ACL_WATCH": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_FILE_SHARING_PREFERENCE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          }
+        ],
+        "note": "File ID can be retrieved by finding a file."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_LABEL_TO_EMAIL": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_EMAILS",
+            "field": "message_id"
+          }
+        ],
+        "note": "Message ID can be retrieved by fetching emails."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_OR_REMOVE_TO_CUSTOMER_LIST": {
+    "params": [
+      {
+        "param": "resource_name",
+        "source": "user",
+        "producers": [],
+        "note": "Resource name is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_PARENT": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "Parent folder ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_PROPERTY": {
+    "params": [
+      {
+        "param": "property_key",
+        "source": "user",
+        "producers": [],
+        "note": "Property key is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ADD_SHEET": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID can be retrieved by searching spreadsheets."
+      }
+    ]
+  },
+  "GOOGLESUPER_AGGREGATE_COLUMN_DATA": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by searching for spreadsheets."
+      },
+      {
+        "param": "sheet_name",
+        "source": "user",
+        "producers": [],
+        "note": "The sheet name is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_APPEND_DIMENSION": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by searching for spreadsheets."
+      },
+      {
+        "param": "sheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The sheet ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_ARCHIVE_CUSTOM_DIMENSION": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "The resource name of the CustomDimension is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_AUTO_RESIZE_DIMENSIONS": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by searching for spreadsheets."
+      }
+    ]
+  },
+  "GOOGLESUPER_BATCH_GET": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by searching for spreadsheets."
+      }
+    ]
+  },
+  "GOOGLESUPER_BATCH_UPDATE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by searching for spreadsheets."
+      },
+      {
+        "param": "sheet_name",
+        "source": "user",
+        "producers": [],
+        "note": "The sheet name is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_BULK_INSERT_TASKS": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "The task list ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDAR_LIST_DELETE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "The calendar ID can be obtained by listing calendars."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDAR_LIST_INSERT": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The calendar ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDAR_LIST_PATCH": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "The calendar ID can be obtained by listing calendars."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDAR_LIST_UPDATE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "The calendar ID can be obtained by listing calendars."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDAR_LIST_WATCH": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The unique identifier for the channel is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CALENDARS_DELETE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID must be retrieved from a list of calendars where the user has owner permissions."
+      }
+    ]
+  },
+  "GOOGLESUPER_CHANNELS_STOP": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The channel ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CLEAR_BASIC_FILTER": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be retrieved from a search of spreadsheets."
+      },
+      {
+        "param": "sheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The sheet ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CLEAR_CALENDAR": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID must be retrieved from a list of calendars."
+      }
+    ]
+  },
+  "GOOGLESUPER_CLEAR_VALUES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be retrieved from a search of spreadsheets."
+      }
+    ]
+  },
+  "GOOGLESUPER_COPY_DOCUMENT": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_COPY_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          }
+        ],
+        "note": "File ID must be retrieved from a search for files."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_CHART": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be retrieved from a search of spreadsheets."
+      },
+      {
+        "param": "sheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The sheet ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_COMMENT": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_DOCUMENTS",
+            "field": "file_id"
+          }
+        ],
+        "note": "File ID must be retrieved from a search for documents."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_CUSTOMER_LIST": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "The name of the customer list is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_DRIVE": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "The name of the shared drive is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_FILE_FROM_TEXT": {
+    "params": [
+      {
+        "param": "file_name",
+        "source": "user",
+        "producers": [],
+        "note": "The desired name for the new file is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_FOLDER": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "Required field provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_FOOTER": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "ID provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_LABEL": {
+    "params": [
+      {
+        "param": "label_name",
+        "source": "user",
+        "producers": [],
+        "note": "Required field provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_NAMED_RANGE": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "Required field provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_PARAGRAPH_BULLETS": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "ID provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_PERMISSION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "folder_id"
+          }
+        ],
+        "note": "File ID must be found using another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_REPLY": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "folder_id"
+          }
+        ],
+        "note": "File ID must be found using another action."
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "comment_id"
+          }
+        ],
+        "note": "Comment ID must be retrieved using another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_SHORTCUT_TO_FILE": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "Required field provided by the user."
+      },
+      {
+        "param": "target_id",
+        "source": "user",
+        "producers": [],
+        "note": "ID provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_SPREADSHEET_COLUMN": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_REPLACE",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_ROW",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_BATCH_VALUES",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be found using another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_SPREADSHEET_ROW": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_REPLACE",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_COLUMN",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_BATCH_VALUES",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be found using another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_TAB": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "ID provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_CREATE_TEAM_DRIVE": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "Required field provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_CHART": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "Get Charts from Spreadsheet"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "Search Spreadsheets"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "Batch get spreadsheet"
+          }
+        ],
+        "note": "The spreadsheet ID must be obtained from another action."
+      },
+      {
+        "param": "chart_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "Get Charts from Spreadsheet"
+          }
+        ],
+        "note": "The chart ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_COMMENT": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": "The file ID must be obtained from another action."
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "List Comments"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_COMMENT",
+            "field": "Create Comment"
+          }
+        ],
+        "note": "The comment ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_CONTENT_RANGE": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_DIMENSION": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "Get Charts from Spreadsheet"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "Search Spreadsheets"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "Batch get spreadsheet"
+          }
+        ],
+        "note": "The spreadsheet ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_DRAFT": {
+    "params": [
+      {
+        "param": "draft_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_DRAFTS",
+            "field": "List Drafts"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_EMAIL_DRAFT",
+            "field": "Create email draft"
+          }
+        ],
+        "note": "The draft ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_EVENT": {
+    "params": [
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_EVENTS_INSTANCES",
+            "field": "Get Event Instances"
+          }
+        ],
+        "note": "The event ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_FILTER": {
+    "params": [
+      {
+        "param": "filter_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_FILTERS",
+            "field": "List Gmail filters"
+          }
+        ],
+        "note": "The filter ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_FOOTER": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      },
+      {
+        "param": "footer_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_DOCUMENT_BY_ID",
+            "field": "Get document by id"
+          }
+        ],
+        "note": "The footer ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_HEADER": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      },
+      {
+        "param": "header_id",
+        "source": "user",
+        "producers": [],
+        "note": "The header ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_LABEL": {
+    "params": [
+      {
+        "param": "label_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_FILTERS",
+            "field": "List Gmail filters"
+          }
+        ],
+        "note": "The label ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_MESSAGE": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "Fetch message by message ID"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "Fetch Message by Thread ID"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_HISTORY",
+            "field": "List Gmail history"
+          }
+        ],
+        "note": "The message ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_NAMED_RANGE": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_PARAGRAPH_BULLETS": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_PERMISSION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": ""
+      },
+      {
+        "param": "permission_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_PERMISSIONS",
+            "field": "List Permissions"
+          }
+        ],
+        "note": "Must call GOOGLEDRIVE_LIST_PERMISSIONS first."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_REPLY": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": ""
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "List Comments"
+          }
+        ],
+        "note": ""
+      },
+      {
+        "param": "reply_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_REVISION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": ""
+      },
+      {
+        "param": "revision_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_REVISIONS",
+            "field": "List File Revisions"
+          }
+        ],
+        "note": "Must call GOOGLEDRIVE_LIST_REVISIONS first."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_TAB": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      },
+      {
+        "param": "tab_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_TABLE_COLUMN": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_TASK": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "action",
+        "producers": [],
+        "note": "Must obtain this ID using 'List Task Lists' action."
+      },
+      {
+        "param": "task_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_ALL_TASKS",
+            "field": "List All Tasks Across All Lists"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_TASKS",
+            "field": "List Tasks"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_TASK",
+            "field": "Get Task"
+          }
+        ],
+        "note": "Must obtain this ID using 'List Tasks' action."
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_TASK_LIST": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DELETE_THREAD": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DOWNLOAD_FILE2": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_DOWNLOAD_FILE_OPERATION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "Find folder"
+          }
+        ],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_EDIT_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "Find file"
+          }
+        ],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_END_ACTIVE_CONFERENCE": {
+    "params": [
+      {
+        "param": "space_name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the space name."
+      }
+    ]
+  },
+  "GOOGLESUPER_EVENTS_GET": {
+    "params": [
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST",
+            "field": "event_id"
+          }
+        ],
+        "note": "Event ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_EVENTS_MOVE": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST_ALL_CALENDARS",
+            "field": "calendar_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendar_id"
+          }
+        ],
+        "note": "Calendar ID must be obtained from a previous action."
+      },
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST_ALL_CALENDARS",
+            "field": "event_id"
+          }
+        ],
+        "note": "Event ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_EVENTS_WATCH": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide a unique channel ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_EXECUTE_SQL": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_EXPORT_DOCUMENT_AS_PDF": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          }
+        ],
+        "note": "File ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "message_id"
+          }
+        ],
+        "note": "Message ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID": {
+    "params": [
+      {
+        "param": "thread_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_THREADS",
+            "field": "thread_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_EMAILS",
+            "field": "thread_id"
+          }
+        ],
+        "note": "Thread ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_FIND_WORKSHEET_BY_TITLE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_FORMAT_CELL": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Spreadsheet ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_FORWARD_MESSAGE": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_EMAILS",
+            "field": "message_id"
+          }
+        ],
+        "note": "Message ID must be obtained from a previous action."
+      }
+    ]
+  },
+  "GOOGLESUPER_GEOCODE_PLACE": {
+    "params": [
+      {
+        "param": "place_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the place ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_ACCOUNT": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the Account."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_ATTACHMENT": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_EMAILS",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_HISTORY",
+            "field": "message_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_MESSAGES:List Gmail messages (Deprecated)",
+            "field": "message_id"
+          }
+        ],
+        "note": "message_id must be obtained from Gmail API responses."
+      },
+      {
+        "param": "attachment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "attachmentId"
+          }
+        ],
+        "note": "attachment_id must be obtained from the 'attachmentId' field."
+      },
+      {
+        "param": "file_name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the desired filename for the downloaded attachment."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_ATTRIBUTION_SETTINGS": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the attribution settings."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_AUDIENCE_EXPORT": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the audience export resource name."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_AUDIENCE_LIST": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the Audience List."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_BATCH_VALUES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "spreadsheet_id must be obtained from other actions."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_CAMPAIGN_BY_ID": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the id of the campaign."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_CAMPAIGN_BY_NAME": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the name of the campaign."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_CONDITIONAL_FORMAT_RULES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "spreadsheet_id must be obtained from other actions."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_CONFERENCE_RECORD_BY_NAME": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the conference record."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_CUSTOM_DIMENSION": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the CustomDimension."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DATA_RETENTION_SETTINGS": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User provides the resource name of the data retention settings."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DATA_SHARING_SETTINGS": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the resource name in the required format."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DOCUMENT_BY_ID": {
+    "params": [
+      {
+        "param": "id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_DOCUMENTS",
+            "field": "document_id"
+          }
+        ],
+        "note": "The document ID can be retrieved by searching for documents."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DOCUMENT_END_INDEX": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the document ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DOCUMENT_PLAINTEXT": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the document ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DRAFT": {
+    "params": [
+      {
+        "param": "draft_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_DRAFTS",
+            "field": "draft_id"
+          }
+        ],
+        "note": "Draft ID can be retrieved by listing drafts."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_DRIVE": {
+    "params": [
+      {
+        "param": "drive_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the shared drive ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_FILTER": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the filter ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_GOOGLE_SIGNALS_SETTINGS": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the resource name in the required format."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_KEY_EVENT": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the resource name in the required format."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_LABEL": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the label ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_MEET": {
+    "params": [
+      {
+        "param": "space_name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the raw space ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_METADATA": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the resource name in the required format."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_PARTICIPANT_SESSION": {
+    "params": [
+      {
+        "param": "name",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_PARTICIPANT_SESSIONS",
+            "field": "name"
+          }
+        ],
+        "note": "Must obtain the participant session resource name from LIST_PARTICIPANT_SESSIONS."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_PERMISSION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "id"
+          }
+        ],
+        "note": "File ID can be obtained from either finding a file or folder."
+      },
+      {
+        "param": "permission_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_PERMISSIONS",
+            "field": "id"
+          }
+        ],
+        "note": "Permission ID must be obtained from LIST_PERMISSIONS."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_PLACE_DETAILS": {
+    "params": [
+      {
+        "param": "name",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_TEXT_SEARCH",
+            "field": "place_id"
+          },
+          {
+            "slug": "GOOGLESUPER_NEARBY_SEARCH",
+            "field": "place_id"
+          }
+        ],
+        "note": "Place ID can be obtained from either TEXT_SEARCH or NEARBY_SEARCH."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_PROPERTY": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the resource name of the Property."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_RECORDINGS_BY_CONFERENCE_RECORD_ID": {
+    "params": [
+      {
+        "param": "conference_record_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the unique identifier for the conference record."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_RECURRING_AUDIENCE_LIST": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the recurring audience list resource name."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_REPORT_TASK": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the report task resource name."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_REVISION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "id"
+          }
+        ],
+        "note": "File ID can be obtained from either finding a file or folder."
+      },
+      {
+        "param": "revision_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the ID of the revision."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_SHEET_NAMES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "id"
+          }
+        ],
+        "note": "Spreadsheet ID can be obtained from SEARCH_SPREADSHEETS."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TABLE_SCHEMA": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "id"
+          }
+        ],
+        "note": "Spreadsheet ID can be obtained from SEARCH_SPREADSHEETS."
+      },
+      {
+        "param": "table_name",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_TABLES",
+            "field": "table_name"
+          }
+        ],
+        "note": "Table name can be obtained from LIST_TABLES."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TASK": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the unique identifier of the task list."
+      },
+      {
+        "param": "task_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_ALL_TASKS",
+            "field": "id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_TASKS",
+            "field": "id"
+          }
+        ],
+        "note": "Task ID can be obtained from either listing all tasks or tasks in a specific list."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TASK_LIST": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "User must provide the unique identifier of the task list."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TRANSCRIPT": {
+    "params": [
+      {
+        "param": "name",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID",
+            "field": "name"
+          }
+        ],
+        "note": "Requires obtaining the transcript resource name first."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TRANSCRIPT_ENTRY": {
+    "params": [
+      {
+        "param": "name",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_TRANSCRIPT_ENTRIES",
+            "field": "name"
+          }
+        ],
+        "note": "Requires obtaining the transcript entry resource name first."
+      }
+    ]
+  },
+  "GOOGLESUPER_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID": {
+    "params": [
+      {
+        "param": "conference_record_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CONFERENCE_RECORDS",
+            "field": "id"
+          }
+        ],
+        "note": "Requires obtaining valid conference record IDs."
+      }
+    ]
+  },
+  "GOOGLESUPER_HIDE_DRIVE": {
+    "params": [
+      {
+        "param": "drive_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the shared drive is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_CHILD": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the child file is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_DIMENSION": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "Requires obtaining the spreadsheet ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_IMAGE_IN_TABLE_CELL": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_TABLE_COLUMN": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_TABLE_ROW": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_TASK": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_TASK_LISTS",
+            "field": "tasklist_id"
+          }
+        ],
+        "note": "Requires obtaining the task list ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_TEXT_ACTION": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_INSERT_TEXT_IN_TABLE_CELL": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_CHARTS": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the spreadsheet ID or URL."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_FILE_LABELS": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "folder_id"
+          }
+        ],
+        "note": "The file ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_HISTORY": {
+    "params": [
+      {
+        "param": "start_history_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_PROFILE",
+            "field": "historyId"
+          }
+        ],
+        "note": "The start history ID can be obtained from the Get Profile action."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_PARTICIPANT_SESSIONS": {
+    "params": [
+      {
+        "param": "conference_record_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the conference record ID."
+      },
+      {
+        "param": "participant_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the participant ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_REPLIES": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "folder_id"
+          }
+        ],
+        "note": "The file ID must be obtained from another action."
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "comment_id"
+          }
+        ],
+        "note": "The comment ID must be obtained from the List Comments action."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_SPREADSHEET_CHARTS": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the spreadsheet ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_TABLES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_LIST_TRANSCRIPT_ENTRIES": {
+    "params": [
+      {
+        "param": "conference_record_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the conference record ID."
+      },
+      {
+        "param": "transcript_id",
+        "source": "user",
+        "producers": [],
+        "note": "The user provides the transcript ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_LOOKUP_SPREADSHEET_ROW": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_MODIFY_FILE_LABELS": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "folder_id"
+          }
+        ],
+        "note": "The file ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_MODIFY_THREAD_LABELS": {
+    "params": [
+      {
+        "param": "thread_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_THREADS",
+            "field": "thread_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "thread_id"
+          }
+        ],
+        "note": "The thread ID must be obtained from another action."
+      }
+    ]
+  },
+  "GOOGLESUPER_MOVE_CHART": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID must be obtained from another action."
+      },
+      {
+        "param": "chart_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CHARTS",
+            "field": "chart_id"
+          }
+        ],
+        "note": "The chart ID must be obtained from the List Charts action."
+      }
+    ]
+  },
+  "GOOGLESUPER_MOVE_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The file_id must be found before moving the file."
+      }
+    ]
+  },
+  "GOOGLESUPER_MOVE_THREAD_TO_TRASH": {
+    "params": [
+      {
+        "param": "thread_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_THREADS",
+            "field": "threads"
+          }
+        ],
+        "note": "The thread_id must be listed before moving the thread to trash."
+      }
+    ]
+  },
+  "GOOGLESUPER_MOVE_TO_TRASH": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_MESSAGES",
+            "field": "messages"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "message"
+          },
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_THREAD_ID",
+            "field": "message"
+          }
+        ],
+        "note": "The message_id must be fetched or listed before moving to trash."
+      }
+    ]
+  },
+  "GOOGLESUPER_MUTATE_CONDITIONAL_FORMAT_RULES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet"
+          }
+        ],
+        "note": "The spreadsheet_id must be found before mutating rules."
+      },
+      {
+        "param": "sheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_SPREADSHEET_INFO",
+            "field": "sheets"
+          }
+        ],
+        "note": "The sheet_id must be retrieved from spreadsheet info."
+      }
+    ]
+  },
+  "GOOGLESUPER_PARSE_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The file_id must be found before parsing."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_CALENDAR": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendars"
+          }
+        ],
+        "note": "The calendar_id must be listed before patching."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_EVENT": {
+    "params": [
+      {
+        "param": "calendar_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_CALENDARS",
+            "field": "calendars"
+          }
+        ],
+        "note": "The calendar_id must be listed before patching the event."
+      },
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_EVENT",
+            "field": "event"
+          },
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST",
+            "field": "events"
+          }
+        ],
+        "note": "The event_id must be found or listed before patching."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_LABEL": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The label ID must be provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_PERMISSION": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The file_id must be found before patching permissions."
+      },
+      {
+        "param": "permission_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_PERMISSIONS",
+            "field": "permissions"
+          }
+        ],
+        "note": "The permission_id must be listed before patching."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_TASK": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "The tasklist_id must be provided by the user."
+      },
+      {
+        "param": "task_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_ALL_TASKS",
+            "field": "tasks"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_TASKS",
+            "field": "tasks"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_TASK",
+            "field": "task"
+          }
+        ],
+        "note": "The task_id must be listed or fetched before patching."
+      }
+    ]
+  },
+  "GOOGLESUPER_PATCH_TASK_LIST": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "The tasklist_id must be provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_PRESENTATIONS_COPY_FROM_TEMPLATE": {
+    "params": [
+      {
+        "param": "template_presentation_id",
+        "source": "user",
+        "producers": [],
+        "note": "The template_presentation_id must be provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_QUERY_AUDIENCE_EXPORT": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_QUERY_AUDIENCE_LIST": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_QUERY_REPORT_TASK": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_QUERY_TABLE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": ""
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": ""
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": ""
+          }
+        ],
+        "note": "Spreadsheet ID can be obtained from searching or listing spreadsheets."
+      }
+    ]
+  },
+  "GOOGLESUPER_REMOVE_ATTENDEE": {
+    "params": [
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST_ALL_CALENDARS",
+            "field": ""
+          }
+        ],
+        "note": "Event ID can be obtained by listing events."
+      }
+    ]
+  },
+  "GOOGLESUPER_REMOVE_LABEL": {
+    "params": [
+      {
+        "param": "label_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_LABELS",
+            "field": ""
+          }
+        ],
+        "note": "Label ID can be obtained by listing labels."
+      }
+    ]
+  },
+  "GOOGLESUPER_REPLACE_ALL_TEXT": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_REPLACE_IMAGE": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_REPLY_TO_THREAD": {
+    "params": [
+      {
+        "param": "thread_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_THREADS",
+            "field": ""
+          }
+        ],
+        "note": "Thread ID can be obtained by listing threads."
+      }
+    ]
+  },
+  "GOOGLESUPER_SEND_DRAFT": {
+    "params": [
+      {
+        "param": "draft_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_DRAFTS",
+            "field": ""
+          }
+        ],
+        "note": "Draft ID can be obtained by listing drafts."
+      }
+    ]
+  },
+  "GOOGLESUPER_SEND_EVENTS": {
+    "params": [
+      {
+        "param": "measurement_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      },
+      {
+        "param": "client_id",
+        "source": "user",
+        "producers": [],
+        "note": ""
+      }
+    ]
+  },
+  "GOOGLESUPER_SET_DATA_VALIDATION_RULE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": ""
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": ""
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": ""
+          }
+        ],
+        "note": "Spreadsheet ID can be obtained from searching or listing spreadsheets."
+      },
+      {
+        "param": "sheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_SPREADSHEET_INFO",
+            "field": ""
+          }
+        ],
+        "note": "Sheet ID can be obtained from spreadsheet info."
+      }
+    ]
+  },
+  "GOOGLESUPER_SETTINGS_WATCH": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "A UUID or similar unique string that identifies this channel."
+      }
+    ]
+  },
+  "GOOGLESUPER_SHEET_FROM_JSON": {
+    "params": [
+      {
+        "param": "sheet_name",
+        "source": "user",
+        "producers": [],
+        "note": "The name for the first worksheet within the newly created spreadsheet."
+      }
+    ]
+  },
+  "GOOGLESUPER_SORT_RANGE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet"
+          }
+        ],
+        "note": "The ID of the spreadsheet."
+      }
+    ]
+  },
+  "GOOGLESUPER_SPREADSHEETS_SHEETS_COPY_TO": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet"
+          }
+        ],
+        "note": "The ID of the spreadsheet containing the sheet to copy."
+      },
+      {
+        "param": "sheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the sheet to copy."
+      },
+      {
+        "param": "destination_spreadsheet_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the spreadsheet to copy the sheet to."
+      }
+    ]
+  },
+  "GOOGLESUPER_SPREADSHEETS_VALUES_BATCH_CLEAR": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet"
+          }
+        ],
+        "note": "The ID of the spreadsheet to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_STOP_WATCH_CHANNEL": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the channel to stop."
+      }
+    ]
+  },
+  "GOOGLESUPER_TRASH_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The ID of the file to trash."
+      }
+    ]
+  },
+  "GOOGLESUPER_UNTRASH_FILE": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The ID of the file to untrash."
+      }
+    ]
+  },
+  "GOOGLESUPER_UNTRASH_MESSAGE": {
+    "params": [
+      {
+        "param": "message_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FETCH_MESSAGE_BY_MESSAGE_ID",
+            "field": "message"
+          }
+        ],
+        "note": "The unique identifier of the email message to remove from trash."
+      }
+    ]
+  },
+  "GOOGLESUPER_UNTRASH_THREAD": {
+    "params": [
+      {
+        "param": "thread_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_THREADS",
+            "field": "thread"
+          }
+        ],
+        "note": "The ID of the thread to remove from trash."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_CHART": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet"
+          }
+        ],
+        "note": "The unique identifier of the Google Sheets spreadsheet containing the chart to update."
+      },
+      {
+        "param": "chart_id",
+        "source": "user",
+        "producers": [],
+        "note": "The unique numeric identifier of the chart to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_COMMENT": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file"
+          }
+        ],
+        "note": "The ID of the file."
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "comment"
+          }
+        ],
+        "note": "The ID of the comment to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DIMENSION_PROPERTIES": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The spreadsheet ID can be obtained by batch getting the spreadsheet."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DOCUMENT_BATCH": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DOCUMENT_MARKDOWN": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID or URL is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DOCUMENT_SECTION_MARKDOWN": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_CREATE_DOCUMENT",
+            "field": "document_id"
+          }
+        ],
+        "note": "The document ID can be obtained by creating a document."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DOCUMENT_STYLE": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_DRAFT": {
+    "params": [
+      {
+        "param": "draft_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_DRAFTS",
+            "field": "draft_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_EMAIL_DRAFT",
+            "field": "draft_id"
+          }
+        ],
+        "note": "The draft ID can be obtained by listing drafts or creating a new draft."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_EVENT": {
+    "params": [
+      {
+        "param": "event_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_EVENT",
+            "field": "id"
+          },
+          {
+            "slug": "GOOGLESUPER_EVENTS_LIST",
+            "field": "id"
+          }
+        ],
+        "note": "The event ID must be retrieved by finding or listing events."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_EXISTING_DOCUMENT": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The document ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_FILE_REVISION_METADATA": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          }
+        ],
+        "note": "The file ID can be obtained by finding a file."
+      },
+      {
+        "param": "revision_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_REVISIONS",
+            "field": "revision_id"
+          }
+        ],
+        "note": "The revision ID can be obtained by listing revisions."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_LABEL": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "The label ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_PROPERTY": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "The property name is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_REPLY": {
+    "params": [
+      {
+        "param": "file_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_FIND_FILE",
+            "field": "file_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_FOLDER",
+            "field": "file_id"
+          }
+        ],
+        "note": "The file ID can be obtained by finding a file or folder."
+      },
+      {
+        "param": "comment_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_COMMENTS",
+            "field": "comment_id"
+          }
+        ],
+        "note": "The comment ID can be obtained by listing comments."
+      },
+      {
+        "param": "reply_id",
+        "source": "user",
+        "producers": [],
+        "note": "The reply ID is provided by the user."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_SPACE": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "The unique identifier of the Google Meet space to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_TAB_PROPERTIES": {
+    "params": [
+      {
+        "param": "document_id",
+        "source": "user",
+        "producers": [],
+        "note": "The ID of the document containing the tab to update."
+      },
+      {
+        "param": "tab_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_GET_DOCUMENT_BY_ID",
+            "field": "tabs[].tabProperties.tabId"
+          }
+        ],
+        "note": "Get valid tab IDs from GOOGLEDOCS_GET_DOCUMENT_BY_ID."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_TASK": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "Task list identifier."
+      },
+      {
+        "param": "task_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_ALL_TASKS",
+            "field": "task_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_TASKS",
+            "field": "task_id"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_TASK",
+            "field": "task_id"
+          }
+        ],
+        "note": "Task identifier."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_TASK_FULL": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "Identifier of the Google Task list that contains the task to be updated."
+      },
+      {
+        "param": "task_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_ALL_TASKS",
+            "field": "task_id"
+          },
+          {
+            "slug": "GOOGLESUPER_LIST_TASKS",
+            "field": "task_id"
+          },
+          {
+            "slug": "GOOGLESUPER_GET_TASK",
+            "field": "task_id"
+          }
+        ],
+        "note": "Identifier of the Google Task to be fully replaced."
+      },
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "Task identifier (REQUIRED). Must match the task_id parameter."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_TASK_LIST": {
+    "params": [
+      {
+        "param": "tasklist_id",
+        "source": "user",
+        "producers": [],
+        "note": "Task list identifier."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPDATE_VALUES_BATCH": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_REPLACE",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_COLUMN",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_ROW",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The ID of the spreadsheet to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_UPLOAD_FROM_URL": {
+    "params": [
+      {
+        "param": "name",
+        "source": "user",
+        "producers": [],
+        "note": "Name for the file in Google Drive, including extension."
+      }
+    ]
+  },
+  "GOOGLESUPER_VALIDATE_EVENTS": {
+    "params": [
+      {
+        "param": "measurement_id",
+        "source": "user",
+        "producers": [],
+        "note": "The measurement ID for web streams."
+      },
+      {
+        "param": "client_id",
+        "source": "user",
+        "producers": [],
+        "note": "Unique client identifier."
+      }
+    ]
+  },
+  "GOOGLESUPER_VALUES_GET": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_REPLACE",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_COLUMN",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_ROW",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The unique identifier of the Google Spreadsheet from which to retrieve values."
+      }
+    ]
+  },
+  "GOOGLESUPER_VALUES_UPDATE": {
+    "params": [
+      {
+        "param": "spreadsheet_id",
+        "source": "action",
+        "producers": [
+          {
+            "slug": "GOOGLESUPER_LIST_SPREADSHEET_CHARTS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_SEARCH_SPREADSHEETS",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_FIND_REPLACE",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_BATCH_GET",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_COLUMN",
+            "field": "spreadsheet_id"
+          },
+          {
+            "slug": "GOOGLESUPER_CREATE_SPREADSHEET_ROW",
+            "field": "spreadsheet_id"
+          }
+        ],
+        "note": "The unique identifier of the Google Spreadsheet to update."
+      }
+    ]
+  },
+  "GOOGLESUPER_WATCH_CHANGES": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "A unique string that identifies this channel."
+      }
+    ]
+  },
+  "GOOGLESUPER_WATCH_FILE": {
+    "params": [
+      {
+        "param": "id",
+        "source": "user",
+        "producers": [],
+        "note": "A UUID or similar unique string that identifies this notification channel."
+      }
+    ]
+  }
+}
